@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="size-classes-title size-classes-desc">
+  <title id="size-classes-title">Apple HIG Size Classes Matrix (Compact vs Regular)</title>
+  <desc id="size-classes-desc">Two-by-two matrix showing how layouts adapt across horizontal and vertical compact and regular size classes without dropping functionality.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+      .font-mono { font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .title { font-size: 20px; font-weight: 700; fill: #1D1D1F; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #6E6E73; }
+      .axis-label { font-size: 12px; font-weight: 700; fill: #1D1D1F; letter-spacing: 0.4px; }
+      .axis-sub { font-size: 11px; font-weight: 500; fill: #6E6E73; }
+      .card-title { font-size: 14px; font-weight: 700; fill: #1D1D1F; }
+      .card-desc { font-size: 11.5px; font-weight: 400; fill: #6E6E73; }
+      .tag { font-size: 10.5px; font-weight: 600; fill: #0071E3; }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="20" fill="#F5F5F7"/>
+
+  <!-- Header -->
+  <text x="40" y="42" class="font-sans title">以可用空間決定版面：四種 Size Classes 組合</text>
+  <text x="40" y="64" class="font-sans subtitle">依據水平與垂直可用空間（Compact / Regular）調整呈現密度，而非寫死裝置型號或直橫向；所有功能保持完整</text>
+
+  <!-- Column Headers (Horizontal Size Class) -->
+  <rect x="132" y="84" width="384" height="32" rx="8" fill="#E8E8ED"/>
+  <text x="324" y="104" text-anchor="middle" class="font-sans axis-label">Horizontal: COMPACT（窄寬度）</text>
+
+  <rect x="536" y="84" width="384" height="32" rx="8" fill="#E3F0FF"/>
+  <text x="728" y="104" text-anchor="middle" class="font-sans axis-label" style="fill:#0071E3">Horizontal: REGULAR（寬寬度）</text>
+
+  <!-- Row Headers (Vertical Size Class) -->
+  <rect x="40" y="132" width="76" height="184" rx="10" fill="#E8E8ED"/>
+  <text x="78" y="216" text-anchor="middle" class="font-sans axis-label">Vertical</text>
+  <text x="78" y="234" text-anchor="middle" class="font-sans axis-label">COMPACT</text>
+  <text x="78" y="252" text-anchor="middle" class="font-sans axis-sub">（低高度）</text>
+
+  <rect x="40" y="336" width="76" height="196" rx="10" fill="#E3F0FF"/>
+  <text x="78" y="424" text-anchor="middle" class="font-sans axis-label" style="fill:#0071E3">Vertical</text>
+  <text x="78" y="442" text-anchor="middle" class="font-sans axis-label" style="fill:#0071E3">REGULAR</text>
+  <text x="78" y="460" text-anchor="middle" class="font-sans axis-sub">（高高度）</text>
+
+  <!-- Cell 1: Compact W x Compact H -->
+  <rect x="132" y="132" width="384" height="184" rx="16" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <!-- Mini Window: narrow & short -->
+  <rect x="152" y="156" width="116" height="84" rx="10" fill="#F5F5F7" stroke="#86868B" stroke-width="1.5"/>
+  <rect x="160" y="164" width="100" height="14" rx="4" fill="#E5E5EA"/>
+  <rect x="160" y="184" width="100" height="32" rx="6" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <rect x="168" y="192" width="52" height="6" rx="3" fill="#1D1D1F" opacity="0.7"/>
+  <rect x="168" y="203" width="76" height="5" rx="2.5" fill="#86868B" opacity="0.45"/>
+  <rect x="160" y="222" width="100" height="12" rx="4" fill="#0071E3" fill-opacity="0.16"/>
+  <!-- Text -->
+  <text x="284" y="172" class="font-sans card-title">Compact W × Compact H</text>
+  <text x="284" y="194" class="font-sans card-desc">情境：iPhone 橫向、小型多工視窗</text>
+  <text x="284" y="218" class="font-sans card-desc">• 精簡頂部與底部列高度</text>
+  <text x="284" y="236" class="font-sans card-desc">• 次要操作收納至 Overflow 選單</text>
+  <text x="284" y="254" class="font-sans card-desc">• 保留單欄主內容避免過度擁擠</text>
+  <rect x="152" y="274" width="132" height="24" rx="12" fill="#F5F5F7"/>
+  <text x="218" y="290" text-anchor="middle" class="font-sans tag" style="fill:#6E6E73">精簡列 + 摺疊操作</text>
+
+  <!-- Cell 2: Regular W x Compact H -->
+  <rect x="536" y="132" width="384" height="184" rx="16" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <!-- Mini Window: wide & short -->
+  <rect x="552" y="156" width="136" height="84" rx="10" fill="#F5F5F7" stroke="#86868B" stroke-width="1.5"/>
+  <rect x="560" y="164" width="120" height="14" rx="4" fill="#E5E5EA"/>
+  <rect x="560" y="184" width="44" height="48" rx="6" fill="#E3F0FF" stroke="#0071E3" stroke-opacity="0.35"/>
+  <rect x="610" y="184" width="70" height="48" rx="6" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <rect x="618" y="194" width="42" height="6" rx="3" fill="#1D1D1F" opacity="0.7"/>
+  <rect x="618" y="206" width="54" height="5" rx="2.5" fill="#86868B" opacity="0.45"/>
+  <!-- Text -->
+  <text x="704" y="172" class="font-sans card-title">Regular W × Compact H</text>
+  <text x="704" y="194" class="font-sans card-desc">情境：大尺寸 iPhone 橫向、寬扁視窗</text>
+  <text x="704" y="218" class="font-sans card-desc">• 善用寬度採雙欄 / Split View</text>
+  <text x="704" y="236" class="font-sans card-desc">• 壓縮垂直 chrome 保留可視區</text>
+  <text x="704" y="254" class="font-sans card-desc">• 展開原本隱藏的工具列操作</text>
+  <rect x="552" y="274" width="144" height="24" rx="12" fill="#E3F0FF"/>
+  <text x="624" y="290" text-anchor="middle" class="font-sans tag">寬版雙欄 + 精簡高度</text>
+
+  <!-- Cell 3: Compact W x Regular H -->
+  <rect x="132" y="336" width="384" height="196" rx="16" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <!-- Mini Window: narrow & tall -->
+  <rect x="160" y="356" width="92" height="148" rx="14" fill="#F5F5F7" stroke="#86868B" stroke-width="1.5"/>
+  <rect x="190" y="362" width="32" height="5" rx="2.5" fill="#1D1D1F" opacity="0.75"/>
+  <rect x="168" y="376" width="76" height="44" rx="6" fill="#7CB5F9" opacity="0.55"/>
+  <rect x="168" y="426" width="76" height="24" rx="6" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <rect x="168" y="454" width="76" height="24" rx="6" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <rect x="170" y="484" width="72" height="14" rx="7" fill="#0071E3" fill-opacity="0.18"/>
+  <!-- Text -->
+  <text x="272" y="376" class="font-sans card-title">Compact W × Regular H</text>
+  <text x="272" y="398" class="font-sans card-desc">情境：直向 iPhone、iPad Slide Over</text>
+  <text x="272" y="422" class="font-sans card-desc">• 單欄垂直捲動結構</text>
+  <text x="272" y="440" class="font-sans card-desc">• 底部浮動 Tab Bar 導覽</text>
+  <text x="272" y="458" class="font-sans card-desc">• 寬度變窄時自動將橫排改為直排</text>
+  <rect x="272" y="480" width="156" height="24" rx="12" fill="#F5F5F7"/>
+  <text x="350" y="496" text-anchor="middle" class="font-sans tag" style="fill:#6E6E73">單欄捲動 + 底部 Tab Bar</text>
+
+  <!-- Cell 4: Regular W x Regular H (Focal Highlight) -->
+  <rect x="536" y="336" width="384" height="196" rx="16" fill="#FFFFFF" stroke="#0071E3" stroke-width="2"/>
+  <!-- Mini Window: wide & tall -->
+  <rect x="552" y="356" width="136" height="148" rx="12" fill="#F5F5F7" stroke="#0071E3" stroke-width="1.5"/>
+  <!-- Sidebar -->
+  <rect x="558" y="362" width="38" height="136" rx="8" fill="#E3F0FF"/>
+  <rect x="564" y="374" width="26" height="8" rx="4" fill="#0071E3" opacity="0.75"/>
+  <rect x="564" y="390" width="24" height="6" rx="3" fill="#0071E3" opacity="0.30"/>
+  <rect x="564" y="404" width="26" height="6" rx="3" fill="#0071E3" opacity="0.30"/>
+  <!-- Main Content Multi-column -->
+  <rect x="602" y="362" width="80" height="44" rx="8" fill="#7CB5F9" opacity="0.65"/>
+  <rect x="602" y="412" width="37" height="40" rx="6" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <rect x="645" y="412" width="37" height="40" rx="6" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <rect x="602" y="458" width="80" height="40" rx="6" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <!-- Text -->
+  <text x="704" y="376" class="font-sans card-title" style="fill:#0071E3">Regular W × Regular H</text>
+  <text x="704" y="398" class="font-sans card-desc">情境：全螢幕 iPad、Mac 大視窗</text>
+  <text x="704" y="422" class="font-sans card-desc">• Tab Bar 轉換為側邊欄 Sidebar</text>
+  <text x="704" y="440" class="font-sans card-desc">• 展開多欄網格與輔助資訊區</text>
+  <text x="704" y="458" class="font-sans card-desc">• 維持該平台熟悉的設計語彙</text>
+  <rect x="704" y="480" width="160" height="24" rx="12" fill="#0071E3"/>
+  <text x="784" y="496" text-anchor="middle" class="font-sans tag" style="fill:#FFFFFF">Sidebar + 多欄展開</text>
+</svg>

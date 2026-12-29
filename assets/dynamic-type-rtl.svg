@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="dynamic-rtl-title dynamic-rtl-desc">
+  <title id="dynamic-rtl-title">Dynamic Type Reflow and RTL Logical Mirroring</title>
+  <desc id="dynamic-rtl-desc">Side-by-side comparison showing horizontal rows stacking vertically at larger Dynamic Type sizes, and leading-to-trailing layout mirroring between LTR and RTL locales.</desc>
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #1D1D1F; }
+      .subtitle { font-size: 13px; font-weight: 400; fill: #6E6E73; }
+      .sec-title { font-size: 15px; font-weight: 700; fill: #1D1D1F; }
+      .label-bold { font-size: 12.5px; font-weight: 600; fill: #1D1D1F; }
+      .label-muted { font-size: 11.5px; font-weight: 400; fill: #6E6E73; }
+      .pill { font-size: 11px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="440" rx="20" fill="#F5F5F7"/>
+
+  <!-- Header -->
+  <text x="40" y="42" class="font-sans title">動態字級重排（Dynamic Type）× 語系方向鏡像（LTR / RTL）</text>
+  <text x="40" y="64" class="font-sans subtitle">確保使用者放大字體時不裁切不重疊，並使用 Leading / Trailing 邏輯邊界自然支援由右至左語系</text>
+
+  <!-- Left Panel: Dynamic Type Reflow -->
+  <rect x="40" y="88" width="428" height="316" rx="16" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <text x="64" y="118" class="font-sans sec-title">1. Dynamic Type 動態字級重排</text>
+  <text x="64" y="138" class="font-sans label-muted">字體放大時：橫向並排自動轉垂直堆疊，容器高度隨文字成長</text>
+
+  <!-- Default Size Card -->
+  <rect x="64" y="154" width="380" height="68" rx="12" fill="#F5F5F7" stroke="#E5E5EA"/>
+  <rect x="76" y="164" width="72" height="20" rx="10" fill="#E8E8ED"/>
+  <text x="112" y="178" text-anchor="middle" class="font-sans pill" fill="#1D1D1F">預設字級</text>
+  <!-- Row items horizontal -->
+  <circle cx="96" cy="202" r="12" fill="#0071E3" fill-opacity="0.18"/>
+  <circle cx="96" cy="202" r="5" fill="#0071E3"/>
+  <text x="118" y="206" class="font-sans label-bold">通知與提示設定</text>
+  <text x="428" y="206" text-anchor="end" class="font-sans label-muted">已開啟 ›</text>
+
+  <!-- Down Arrow -->
+  <line x1="254" y1="226" x2="254" y2="252" stroke="#0071E3" stroke-width="2"/>
+  <polygon points="248,248 260,248 254,256" fill="#0071E3"/>
+  <rect x="270" y="230" width="132" height="20" rx="10" fill="#E3F0FF"/>
+  <text x="336" y="244" text-anchor="middle" class="font-sans pill" fill="#0071E3">字級放大自動重排</text>
+
+  <!-- Accessibility Large Size Card -->
+  <rect x="64" y="262" width="380" height="122" rx="12" fill="#F5F5F7" stroke="#0071E3" stroke-width="1.6"/>
+  <rect x="76" y="272" width="108" height="20" rx="10" fill="#0071E3"/>
+  <text x="130" y="286" text-anchor="middle" class="font-sans pill" fill="#FFFFFF">無障礙大字級</text>
+  <!-- Stacked multi-line -->
+  <text x="80" y="318" class="font-sans" style="font-size:18px;font-weight:700;fill:#1D1D1F">通知與提示設定</text>
+  <text x="80" y="342" class="font-sans" style="font-size:15px;font-weight:400;fill:#6E6E73">自動換行成多行，避免文字被截斷</text>
+  <text x="80" y="368" class="font-sans" style="font-size:16px;font-weight:600;fill:#0071E3">狀態：已開啟 ›</text>
+
+  <!-- Right Panel: RTL Mirroring -->
+  <rect x="492" y="88" width="428" height="316" rx="16" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <text x="516" y="118" class="font-sans sec-title">2. 邏輯對齊與 RTL 自動鏡像</text>
+  <text x="516" y="138" class="font-sans label-muted">採用 Leading / Trailing（而非寫死 Left / Right），多語系自動翻轉</text>
+
+  <!-- LTR Card -->
+  <rect x="516" y="156" width="380" height="88" rx="12" fill="#F5F5F7" stroke="#E5E5EA"/>
+  <rect x="528" y="166" width="104" height="20" rx="10" fill="#E3F0FF"/>
+  <text x="580" y="180" text-anchor="middle" class="font-sans pill" fill="#0071E3">LTR（中文 / EN）</text>
+  <text x="880" y="180" text-anchor="end" class="font-sans label-muted">Leading → Trailing</text>
+  <!-- LTR Row -->
+  <rect x="528" y="194" width="356" height="40" rx="10" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <rect x="540" y="202" width="24" height="24" rx="6" fill="#0071E3"/>
+  <text x="576" y="218" class="font-sans label-bold">檔案列表項目</text>
+  <text x="870" y="219" text-anchor="end" class="font-sans label-bold" style="fill:#86868B">›</text>
+
+  <!-- Mirror Indicator (symmetric vertical gap y=244..298, center y=271) -->
+  <line x1="706" y1="244" x2="706" y2="298" stroke="#6E6E73" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <rect x="636" y="259" width="140" height="24" rx="12" fill="#E8E8ED" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="706" y="275" text-anchor="middle" class="font-sans pill" fill="#1D1D1F">⇄ 邏輯邊界自動鏡像</text>
+
+  <!-- RTL Card -->
+  <rect x="516" y="298" width="380" height="88" rx="12" fill="#F5F5F7" stroke="#E5E5EA"/>
+  <rect x="780" y="308" width="104" height="20" rx="10" fill="#EAF7EE"/>
+  <text x="832" y="322" text-anchor="middle" class="font-sans pill" fill="#248A3D">RTL（AR / HE）</text>
+  <text x="530" y="322" class="font-sans label-muted">Trailing ← Leading</text>
+  <!-- RTL Row (mirrored) -->
+  <rect x="528" y="336" width="356" height="40" rx="10" fill="#FFFFFF" stroke="#D2D2D7"/>
+  <rect x="848" y="344" width="24" height="24" rx="6" fill="#248A3D"/>
+  <text x="836" y="360" text-anchor="end" class="font-sans label-bold">عنصر القائمة</text>
+  <text x="542" y="361" text-anchor="end" class="font-sans label-bold" style="fill:#86868B">‹</text>
+</svg>
