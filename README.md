@@ -6,9 +6,11 @@
 
 ## 繁體中文
 
-這是一份整理自 Apple 官方 **Human Interface Guidelines — Layout（人機介面指南：版面配置）**（對應 Apple 官方 DocC 2026-09-09 更新版，並補充 `Scroll views` 與 `Spatial layout` 相關條目）的 AI Agent Skill。當您用 AI 設計 App 畫面、規劃響應式網頁版面，或審查現有 UI 的資訊層級與留白結構時，它能讓 Agent 直接依循 Apple 官方版面邏輯工作，而不是憑印象套用通用排版。
+這是一份**非官方、由社群獨立整理**的 AI Agent Skill，參考整理自 [Apple 官方 Human Interface Guidelines — Layout](https://developer.apple.com/design/human-interface-guidelines/layout)（對應 Apple DocC 2026-09-09 更新版，並補充 `Scroll views` 與 `Spatial layout` 相關條目）。當您用 AI 設計 App 畫面、規劃響應式網頁版面，或審查現有 UI 的資訊層級與留白結構時，它能讓 Agent 直接依循 Apple 版面邏輯工作，而不是憑印象套用通用排版。
 
 > **定位與分工：** 本 Skill 專注於**版面結構、空間層級與跨裝置適配**（視覺層級、分組、漸進式揭露、內容與控制項分離、Safe Area、Layout Guides、Size Classes、Dynamic Type 動態字級重排、RTL 與各平台幾何規格）。若同時需要 Liquid Glass 玻璃材質、折射、字級階梯與系統配色，建議搭配 `apple-liquid-glass` 一起使用。
+
+> **聲明：** 本專案為獨立整理之參考用 Skill 與原創線框示意圖，**並非 Apple Inc. 官方出品，亦無任何關聯或背書**。Apple、iOS、iPadOS、macOS、tvOS、visionOS、watchOS 與 SwiftUI 等皆為 Apple Inc. 之註冊商標；完整權威規範請以 [Apple Developer 官方文件](https://developer.apple.com/design/human-interface-guidelines/layout) 為準。本儲存庫之原創內容採 [MIT License](./LICENSE) 釋出。
 
 ---
 
@@ -110,7 +112,7 @@ npx skills add mila8584/apple-hig-layout
 
 ## English
 
-An AI Agent Skill distilling Apple's **Human Interface Guidelines — Layout** (`developer.apple.com/design/human-interface-guidelines/layout`, verified against Apple DocC data updated 2026-09-09, supplemented with `Scroll views` and `Spatial layout`). It equips coding and design agents with a repeatable **5-step layout workflow** and an exhaustive **Layout Audit checklist** for designing screens, wireframes, responsive web apps, and native Apple apps.
+An **unofficial, independent** AI Agent Skill distilling [Apple's Human Interface Guidelines — Layout](https://developer.apple.com/design/human-interface-guidelines/layout) (verified against Apple DocC data updated 2026-09-09, supplemented with `Scroll views` and `Spatial layout`). It equips coding and design agents with a repeatable **5-step layout workflow** and an exhaustive **Layout Audit checklist** for designing screens, wireframes, responsive web apps, and native Apple apps.
 
 > **Scope split:** This skill governs **spatial structure and adaptability** (visual hierarchy, grouping, progressive disclosure, content-vs-chrome separation, safe areas, layout guides, size classes, Dynamic Type reflow, RTL, and platform geometry). Pair with `apple-liquid-glass` when you also need Liquid Glass materials, refraction, type scales, and system colors.
 
@@ -132,6 +134,8 @@ Or copy `SKILL.md` and `references/` manually into:
 - **Claude Code (Global):** `~/.claude/skills/apple-hig-layout/`
 - **Project-local:** `.agents/skills/apple-hig-layout/`
 
-## Provenance
+## Provenance & License
 
-Content is distilled from Apple's official Human Interface Guidelines (`Layout`, `Scroll views`, and `Spatial layout`). Apple, iOS, iPadOS, macOS, tvOS, visionOS, and watchOS are trademarks of Apple Inc. This repository is an independent agent-skill reference and is not affiliated with Apple.
+Content is an independent distillation based on [Apple's Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/layout) (`Layout`, `Scroll views`, and `Spatial layout`), accompanied by original wireframe SVG diagrams. Apple, iOS, iPadOS, macOS, tvOS, visionOS, watchOS, and SwiftUI are trademarks of Apple Inc. This repository is an unofficial community agent-skill reference and is not affiliated with or endorsed by Apple Inc.
+
+Original skill files, documentation, and SVG diagrams in this repository are released under the [MIT License](./LICENSE).
